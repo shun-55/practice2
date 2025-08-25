@@ -1,0 +1,10 @@
+import time
+import winsound
+
+seconds = int(input("タイマーの秒数を入力してください："))
+while seconds > 0:
+    print(f"残り{seconds}秒")
+    time.sleep(1)
+    seconds -= 1
+print("タイマー終了！")
+winsound.Beep(1000, 10000)  # 1000Hzで1秒間ビープ音を鳴らす
